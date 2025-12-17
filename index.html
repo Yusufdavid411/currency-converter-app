@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Money Converter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>Money Converter</h1>
+    <p class="info">
+        Type your amount, choose currencies, then tap convert.
+    </p>
+
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <label>From</label>
+    <select id="fromCurrency">
+        <option value="NGN">Nigerian Naira (₦)</option>
+        <option value="USD">US Dollar ($)</option>
+        <option value="EUR">Euro (€)</option>
+    </select>
+
+    <label>To</label>
+    <select id="toCurrency">
+        <option value="USD">US Dollar ($)</option>
+        <option value="NGN">Nigerian Naira (₦)</option>
+        <option value="EUR">Euro (€)</option>
+    </select>
+
+    <button id="convertBtn">Convert</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
